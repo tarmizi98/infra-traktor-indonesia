@@ -1,0 +1,1553 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>Agency - Start Bootstrap Theme</title>
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Font Awesome icons (free version)-->
+    <script
+      src="https://use.fontawesome.com/releases/v6.3.0/js/all.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Google fonts-->
+    <link
+      href="https://fonts.googleapis.com/css?family=Montserrat:400,700"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body id="page-top">
+    <!-- Navigation-->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="#page-top"
+          ><img src="assets/img/infra-logo.jpg" alt="..."
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarResponsive"
+          aria-controls="navbarResponsive"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          Menu
+          <i class="fas fa-bars ms-1"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#masthead">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#product">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Masthead-->
+    <header class="masthead" id="masthead">
+      <div class="container" FnavZ>
+        <div class="col-lg-6 text-center text-lg-start">
+          <img
+            src="assets/img/develon-logo.png"
+            alt="Develon Logo"
+            class="img-fluid"
+            data-aos="fade-down"
+            style="width: 50%; height: auto; margin-bottom: 10%"
+          />
+          <p
+            class="text-white pb-2"
+            data-aos="fade-right"
+            data-aos-delay="200"
+            data-aos-duration="1200"
+            style="
+              margin-bottom: 5%;
+              font-size: clamp(1.2rem, 2vw, 1.6rem);
+              line-height: 1.7;
+              opacity: 0.9;
+              letter-spacing: 0.5px;
+            "
+          >
+            Develon is the Indonesian representative office for HD Construction
+            Equipment, a Korea-based engineering and machinery manufacturer of
+            the Develon brand worldwide.
+          </p>
+
+          <a
+            href="#contact"
+            class="btn animated slideInLeft"
+            style="
+              background-color: #fe6005;
+              color: #fff;
+              font-weight: 700;
+              font-size: 1.2rem;
+              padding: 12px 28px;
+              border: none;
+            "
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- Product-->
+    <section
+      class="page-section"
+      id="product"
+      style="background-color: #2b2e35"
+    >
+      <div class="container">
+        <div class="text-center">
+          <h2
+            data-aos="zoom-in"
+            data-aos-delay="0"
+            class="section-heading text-uppercase title-line"
+            style="margin-bottom: 30px; color: white"
+          >
+            Product List
+          </h2>
+        </div>
+
+        <!-- FILTER BUTTON -->
+        <div class="text-center" style="margin-bottom: 40px">
+          <button
+            data-aos="zoom-in"
+            data-aos-delay="100"
+            class="filter-btn active-filter"
+            onclick="filterSelection('all', this)"
+            style="
+              background-color: #fe6005;
+              color: white;
+              border: 1px solid #fe6005;
+              padding: 8px 18px;
+              margin: 5px;
+              border-radius: 5px;
+              font-weight: 600;
+              cursor: pointer;
+            "
+          >
+            All
+          </button>
+
+          <button
+            data-aos="zoom-in"
+            data-aos-delay="200"
+            class="filter-btn"
+            onclick="filterSelection('excavator', this)"
+            style="
+              background-color: transparent;
+              color: #fe6005;
+              border: 1px solid #fe6005;
+              padding: 8px 18px;
+              margin: 5px;
+              border-radius: 5px;
+              font-weight: 600;
+              cursor: pointer;
+            "
+          >
+            Excavator
+          </button>
+
+          <button
+            data-aos="zoom-in"
+            data-aos-delay="300"
+            class="filter-btn"
+            onclick="filterSelection('wheel-loader', this)"
+            style="
+              background-color: transparent;
+              color: #fe6005;
+              border: 1px solid #fe6005;
+              padding: 8px 18px;
+              margin: 5px;
+              border-radius: 5px;
+              font-weight: 600;
+              cursor: pointer;
+            "
+          >
+            Wheel Loader
+          </button>
+
+          <button
+            data-aos="zoom-in"
+            data-aos-delay="400"
+            class="filter-btn"
+            onclick="filterSelection('adt', this)"
+            style="
+              background-color: transparent;
+              color: #fe6005;
+              border: 1px solid #fe6005;
+              padding: 8px 18px;
+              margin: 5px;
+              border-radius: 5px;
+              font-weight: 600;
+              cursor: pointer;
+            "
+          >
+            ADT
+          </button>
+        </div>
+
+        <!-- CARD LIST -->
+        <div class="row g-4">
+          <!-- 1 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="600"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/exca/220/1.jpeg"
+                alt="DX220A-2M"
+              />
+              <div class="card-body"><h5 class="card-title">DX220A-2M</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">22 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">Cummins</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket</span
+                  ><span style="width: 50%; text-align: right">1.08 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="700"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/exca/60/3.png"
+                alt="DX225LC"
+              />
+              <div class="card-body"><h5 class="card-title">DX60D</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">5,95 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">
+                    DEVELON DW02</span
+                  >
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket </span
+                  ><span style="width: 50%; text-align: right">0.25 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="700"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top product-card"
+                src="../assets/img/exca/80/1.png"
+                alt="DX300LC"
+              />
+              <div class="card-body"><h5 class="card-title">DX80D</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">7,65 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right"
+                    >DEVELON DW02</span
+                  >
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket </span
+                  ><span style="width: 50%; text-align: right">0.3 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="800"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/exca/300/3.png"
+                alt="DX340LC"
+              />
+              <div class="card-body">
+                <h5 class="card-title">DX300LCA-7M</h5>
+              </div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">31.4 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">DE08TIS</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket </span
+                  ><span style="width: 50%; text-align: right">1.5 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="900"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/exca/360/1.png"
+                alt="DX420LC"
+              />
+              <div class="card-body">
+                <h5 class="card-title">DX360LC-7B</h5>
+              </div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">35.9 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">
+                    SCANIA DC09</span
+                  >
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket </span
+                  ><span style="width: 50%; text-align: right">2.32 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1000"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/exca/530/1.png"
+                alt="DX500LC"
+              />
+              <div class="card-body">
+                <h5 class="card-title">DX530LCA-7B</h5>
+              </div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">52.3 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">DX12</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket </span
+                  ><span style="width: 50%; text-align: right">3.2 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1100"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/exca/800/2.png"
+                alt="DL200A"
+              />
+              <div class="card-body">
+                <h5 class="card-title">DX800LC-5B</h5>
+              </div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">76.9 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">2506D</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket</span
+                  ><span style="width: 50%; text-align: right">3.42 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card excavator">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1200"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/exca/1000/1.png"
+                alt="DL250A"
+              />
+              <div class="card-body">
+                <h5 class="card-title">DX1000LC-7</h5>
+              </div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">100 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right"
+                    >Perkins 2806D</span
+                  >
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket</span
+                  ><span style="width: 50%; text-align: right">6.8 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card wheel-loader">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1300"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/wl/sd300/1.png"
+                alt="DX530LC"
+              />
+              <div class="card-body"><h5 class="card-title">SD300N</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">16.5 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">Weichai</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket </span
+                  ><span style="width: 50%; text-align: right">3 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card wheel-loader">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1400"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/wl/sd200/1.png"
+                alt="DX800LC"
+              />
+              <div class="card-body"><h5 class="card-title">SD200N</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">10.3 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">Weichai</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket </span
+                  ><span style="width: 50%; text-align: right">2 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 11 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card adt">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1500"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/adt/da30/1.png"
+                alt="DL300A"
+              />
+              <div class="card-body"><h5 class="card-title">DA30</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Kapasitas Bodi</span
+                  ><span style="width: 50%; text-align: right">17.8 m³</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">DC09</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Kapasitas Maks.</span
+                  ><span style="width: 50%; text-align: right"
+                    >28 Metrik ton</span
+                  >
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 12 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card adt">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1600"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/adt/da45/1.png"
+                alt="DA30"
+              />
+              <div class="card-body"><h5 class="card-title">DA45</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Kapasitas Bodi</span
+                  ><span style="width: 50%; text-align: right">26 m³</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right">DC13</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Berat Bersih</span
+                  ><span style="width: 50%; text-align: right"
+                    >40 Metrik ton</span
+                  >
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 13 -->
+          <div class="col-12 col-sm-6 col-xxl-3 filter-card wheel-loader">
+            <div
+              class="card h-100 product-card"
+              data-aos="fade-up"
+              data-aos-delay="1700"
+              style="
+                background-color: #2b2e35;
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+                border: none;
+                color: white;
+              "
+            >
+              <img
+                class="card-img-top"
+                src="../assets/img/wl/550/1.png"
+                alt="DA45"
+              />
+              <div class="card-body"><h5 class="card-title">DL550-7</h5></div>
+              <ul
+                class="list-group list-group-flush"
+                style="background-color: #2b2e35"
+              >
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Weight</span
+                  ><span style="width: 50%; text-align: right">32 Ton</span>
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Engine</span
+                  ><span style="width: 50%; text-align: right"
+                    >Scania DC13</span
+                  >
+                </li>
+                <li
+                  class="list-group-item"
+                  style="
+                    background-color: #2b2e35;
+                    color: white;
+                    border-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                  "
+                >
+                  <span style="width: 50%">Bucket</span
+                  ><span style="width: 50%; text-align: right">5.4 m³</span>
+                </li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="view-detail-btn"> View Detail </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIEW MORE -->
+        <div class="text-center" style="margin-top: 40px">
+          <button
+            id="viewMoreBtn"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            onclick="showMoreCards()"
+            style="
+              background-color: #fe6005;
+              color: white;
+              padding: 10px 22px;
+              border: none;
+              border-radius: 5px;
+              font-weight: 600;
+              cursor: pointer;
+            "
+          >
+            View More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      let expandedAll = false;
+
+      function resetButtons() {
+        const buttons = document.querySelectorAll(".filter-btn");
+        buttons.forEach(function (btn) {
+          btn.style.backgroundColor = "transparent";
+          btn.style.color = "#fe6005";
+          btn.style.border = "1px solid #fe6005";
+        });
+      }
+
+      function showFirstEight() {
+        const cards = document.querySelectorAll(".filter-card");
+        const button = document.getElementById("viewMoreBtn");
+
+        cards.forEach(function (card, index) {
+          if (index < 8) {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        });
+
+        button.style.display = "inline-block";
+        expandedAll = false;
+      }
+
+      function showMoreCards() {
+        const cards = document.querySelectorAll(".filter-card");
+        const button = document.getElementById("viewMoreBtn");
+
+        cards.forEach(function (card) {
+          card.style.display = "block";
+        });
+
+        button.style.display = "none";
+        expandedAll = true;
+      }
+
+      function filterSelection(category, button) {
+        const cards = document.querySelectorAll(".filter-card");
+        const viewMoreBtn = document.getElementById("viewMoreBtn");
+
+        resetButtons();
+        button.style.backgroundColor = "#fe6005";
+        button.style.color = "white";
+        button.style.border = "1px solid #fe6005";
+
+        if (category === "all") {
+          if (expandedAll) {
+            cards.forEach(function (card) {
+              card.style.display = "block";
+            });
+            viewMoreBtn.style.display = "none";
+          } else {
+            showFirstEight();
+          }
+          return;
+        }
+
+        cards.forEach(function (card) {
+          if (card.classList.contains(category)) {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        });
+
+        viewMoreBtn.style.display = "none";
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        showFirstEight();
+      });
+    </script>
+    <!-- About Us-->
+    <section class="page-section bg-light" id="about">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <h2
+            class="section-heading text-uppercase title-line"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            style="margin-bottom: 50px"
+          >
+            About Us
+          </h2>
+        </div>
+        <div class="row align-items-center gx-5">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <img
+              data-aos="fade-right"
+              data-aos-delay="400"
+              src="assets/img/cover.jpg"
+              alt="About Us"
+              class="img-fluid rounded-5"
+              style="width: 100%"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h3
+              class="mb-4"
+              style="color: #212529"
+              data-aos="fade-left"
+              data-aos-delay="400"
+            >
+              PT Infra Traktor Indonesia
+            </h3>
+            <p
+              class="mb-4"
+              style="text-align: justify; color: #212529"
+              data-aos="fade-left"
+              data-aos-delay="400"
+            >
+              PT Infra Traktor Indonesia is a company engaged in the provision
+              of heavy equipment and construction solutions, trusted across
+              Indonesia. We are committed to supporting a wide range of
+              industrial needs, from construction and mining to plantations, by
+              delivering high-quality products and professional services.
+            </p>
+
+            <p
+              class=""
+              style="text-align: justify; color: #212529"
+              data-aos="fade-left"
+              data-aos-delay="400"
+            >
+              Supported by an experienced and competent team, PT Infra Traktor
+              Indonesia always prioritizes customer satisfaction through fast,
+              precise, and efficient service. We provide various types of heavy
+              equipment such as excavators, along with after-sales services to
+              ensure each unit operates optimally.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- News-->
+    <section class="page-section bg-light" id="news"></section>
+    <!-- Contact-->
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      #contact {
+        background-color: #212529;
+        background-image: url("../assets/img/map-image.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        padding: 80px 0;
+      }
+
+      #contact .section-heading {
+        color: #fff;
+      }
+
+      .form-control {
+        padding: 1.2rem;
+      }
+
+      /* 🔥 FIX UTAMA */
+      .row.align-items-stretch {
+        align-items: stretch;
+      }
+
+      textarea.form-control {
+        height: 100%;
+        min-height: unset;
+      }
+
+      /* button */
+      .btn-orange {
+        background: #fe6005;
+        color: white;
+        padding: 12px 30px;
+        border: none;
+      }
+
+      .btn-orange:hover {
+        background: #e05500;
+      }
+    </style>
+    <body>
+      <section class="page-section" id="contact">
+        <div class="container">
+          <!-- HEADER -->
+          <div class="text-center">
+            <h2
+              class="section-heading text-uppercase title-line"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              Contact Us
+            </h2>
+          </div>
+          <div class="text-center mt-5 contact-buttons">
+            <a
+              href="contact@infra-traktor.co.id"
+              class="contact-btn"
+              data-aos="zoom-in"
+              data-aos-delay="400"
+            >
+              <i class="fas fa-envelope"></i> Email
+            </a>
+
+            <a
+              href="https://wa.me/6282173003331"
+              data-aos="zoom-in"
+              data-aos-delay="500"
+              target="_blank"
+              class="contact-btn"
+            >
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+
+            <a
+              href="https://www.linkedin.com/company/pt-infra-traktor-indonesia"
+              data-aos="zoom-in"
+              data-aos-delay="600"
+              target="_blank"
+              class="contact-btn"
+            >
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+
+            <a
+              href="https://www.instagram.com/infratraktorindonesia/"
+              data-aos="zoom-in"
+              data-aos-delay="700"
+              target="_blank"
+              class="contact-btn"
+            >
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+
+            <a
+              href="https://www.tiktok.com/@infratraktorindon"
+              data-aos="zoom-in"
+              data-aos-delay="800"
+              target="_blank"
+              class="contact-btn"
+            >
+              <i class="fab fa-tiktok"></i> TikTok
+            </a>
+          </div>
+          <!-- FORM -->
+          <form
+            id="contactForm"
+            action="https://formspree.io/f/mdawqjby"
+            method="POST"
+            data-aos="fade-up"
+            data-aos-delay="1100"
+          >
+            <div class="row mt-5 align-items-stretch">
+              <!-- LEFT -->
+              <div class="col-md-6 d-flex flex-column">
+                <div class="mb-3 flex-fill">
+                  <input
+                    class="form-control h-100"
+                    name="name"
+                    type="text"
+                    placeholder="Your Name *"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3 flex-fill">
+                  <input
+                    class="form-control h-100"
+                    name="email"
+                    type="email"
+                    placeholder="Your Email *"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3 flex-fill">
+                  <input
+                    class="form-control h-100"
+                    name="phone"
+                    type="text"
+                    placeholder="Your Phone"
+                  />
+                </div>
+              </div>
+
+              <!-- RIGHT -->
+              <div class="col-md-6 d-flex">
+                <textarea
+                  class="form-control w-100"
+                  name="message"
+                  placeholder="Your Message *"
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="text-center mt-4">
+              <button type="submit" class="btn btn-orange">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- MODAL -->
+      <div class="modal fade" id="successModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content" style="background: #2b2e35; color: white">
+            <div class="modal-body text-center p-4">
+              <h4>✅ Success!</h4>
+              <p>Your message has been sent successfully.</p>
+              <button class="btn btn-orange" data-bs-dismiss="modal">
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bootstrap JS -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+      <!-- FORM SCRIPT -->
+      <script>
+        document
+          .getElementById("contactForm")
+          .addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const form = this;
+            const data = new FormData(form);
+
+            const response = await fetch(form.action, {
+              method: "POST",
+              body: data,
+              headers: { Accept: "application/json" },
+            });
+
+            if (response.ok) {
+              form.reset();
+              new bootstrap.Modal(
+                document.getElementById("successModal"),
+              ).show();
+            } else {
+              alert("❌ Failed to send message");
+            }
+          });
+      </script>
+    </body>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="successModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content" style="background: #2b2e35; color: white">
+          <div class="modal-body text-center p-4">
+            <h4>✅ Success!</h4>
+            <p>Your message has been sent successfully.</p>
+            <button class="btn btn-orange" data-bs-dismiss="modal">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- FORM SCRIPT -->
+    <script>
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", async function (e) {
+          e.preventDefault();
+
+          const form = this;
+          const data = new FormData(form);
+
+          const response = await fetch(form.action, {
+            method: "POST",
+            body: data,
+            headers: { Accept: "application/json" },
+          });
+
+          if (response.ok) {
+            form.reset();
+            new bootstrap.Modal(document.getElementById("successModal")).show();
+          } else {
+            alert("❌ Failed to send message");
+          }
+        });
+    </script>
+    <!-- Footer-->
+    <footer class="footer py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-4 text-lg-start">
+            Copyright &copy; infra-traktor.co.id 2026
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Bootstrap core JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core theme JS-->
+    <script src="js/scripts.js"></script>
+    <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+    <!-- * *                               SB Forms JS                               * *-->
+    <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+    <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+    <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100,
+        easing: "ease-in-out",
+      });
+    </script>
+  </body>
+</html>
